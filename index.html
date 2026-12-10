@@ -3,41 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sadhika V. S. — Applied AI projects in vehicle detection and resume matching.">
+<meta name="description" content="Sadhika V. S., Applied AI/ML Developer. Explore Python projects in computer vision, NLP, and predictive modeling.">
 <meta name="theme-color" content="#101722">
-<title>Sadhika V. S. | Applied AI Portfolio</title>
+<title>Sadhika V. S. | Applied AI/ML Developer</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap header">
 <a class="brand" href="#main"><span>SV</span> Sadhika V. S.</a>
-<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="main">
 <section class="wrap hero" aria-labelledby="name">
-<p class="eyebrow">Applied AI · Python development</p>
 <h1 id="name">Sadhika V. S.</h1>
-<p class="pitch">Computer vision and NLP projects that turn raw inputs into results people can explore.</p>
-<div class="links"><a class="button primary" href="#work">Explore my projects</a><a class="button" href="https://github.com/sadhikasunilkumar-lgtm">GitHub profile</a></div>
+<p class="role">Applied AI/ML Developer</p>
+<p class="pitch">I build Python applications for computer vision, natural language processing, and predictive modeling. At Edxera, I work on data preparation, visualization, and model training and evaluation.</p>
+<div class="links"><a class="button primary" href="#work">Explore my projects</a><a class="button" href="mailto:sadhikasunilkumar@gmail.com">Email me</a><a class="button" href="https://github.com/sadhikasunilkumar-lgtm">GitHub profile</a></div>
 </section>
 <section class="wrap work" id="work" aria-labelledby="work-title">
 <h2 id="work-title">Selected projects</h2>
 <div class="grid">
 <article class="card">
 <div class="visual vision" aria-hidden="true"><div class="road"></div><div class="target car"><span>CAR</span></div><div class="target bus"><span>BUS</span></div><div class="target truck"><span>TRUCK</span></div></div>
-<div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Detects vehicles in images and tracks them across traffic video frames. The dashboard shows counts by vehicle type and lets users download an annotated video.</p><details><summary>Implementation details</summary><p>The Streamlit dashboard uses YOLO11n and ByteTrack. A separate VisDrone training pipeline supports five custom classes, including auto-rickshaws. An optional classifier estimates vehicle brands from cropped detections.</p></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
+<div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Built a dashboard that detects vehicles in images, tracks them across video frames, and exports annotated footage with counts by vehicle type.</p><details><summary>Implementation details</summary><p>The Streamlit dashboard uses YOLO11n and ByteTrack. I prepared VisDrone annotations and trained a separate YOLO detector for cars, motorcycles, buses, lorries, and auto-rickshaws. An optional classifier estimates vehicle brands from cropped detections.</p></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
 </article>
 <article class="card">
 <div class="visual language" aria-hidden="true"><div class="sheet"><span>RESUME</span><i></i><i></i><i></i></div><div class="matches"><span>SKILL ALIGNMENT</span><b></b><b></b><b></b></div></div>
-<div class="body"><p class="eyebrow">Natural language processing</p><h3>Resume AI Matcher</h3><p>Compares a PDF resume with a job description and surfaces skill matches and gaps alongside education and experience signals.</p><details><summary>Implementation details</summary><p>The app extracts PDF text, measures keyword overlap with TF-IDF, and compares meaning using MiniLM embeddings. A Plotly dashboard explains the component scores, and users can download a text report.</p></details><ul class="tags" aria-label="Technologies"><li>Python</li><li>Sentence Transformers</li><li>scikit-learn</li><li>Plotly</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/resume-ai-matcher">View resume project on GitHub</a></div>
+<div class="body"><p class="eyebrow">Natural language processing</p><h3>Resume AI Matcher</h3><p>Built a Streamlit app that compares a PDF resume with a job description and shows skill matches, gaps, education, and experience indicators.</p><details><summary>Implementation details</summary><p>The app extracts PDF text, measures keyword overlap with TF-IDF, and compares meaning using MiniLM embeddings. A Plotly dashboard explains the component scores, and users can download a text report. An early FastAPI prototype provides health endpoints.</p></details><ul class="tags" aria-label="Technologies"><li>Python</li><li>Sentence Transformers</li><li>scikit-learn</li><li>Plotly</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/resume-ai-matcher">View resume project on GitHub</a></div>
+</article>
+<article class="card">
+<div class="visual churn" aria-hidden="true"><div class="chart"><span>CHURN CLASSIFICATION</span><div class="bars"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+<div class="body"><p class="eyebrow">Predictive modeling</p><h3>Telco Customer Churn Classification</h3><p>Used customer data to predict churn. Cleaned and prepared the dataset, explored it with visualizations, and evaluated the classifier.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>scikit-learn</li><li>Seaborn</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/Telco-Customer-Churn-Classification">View churn project on GitHub</a></div>
 </article>
 </div>
 </section>
-<section class="wrap closing" id="about">
-<div><h2>About me</h2><p>I build Python applications that bring machine learning into usable interfaces. My projects span annotation and model training for computer vision, text extraction and semantic similarity for NLP, and dashboards that make results easy to review.</p></div>
-<div id="contact"><h2>Get in touch</h2><p>For project discussions and opportunities, reach me by email.</p><a class="email" href="mailto:sadhikasunilkumar@gmail.com">sadhikasunilkumar@gmail.com</a></div>
+<section class="wrap closing" aria-label="Professional background">
+<div id="experience">
+<h2>Experience</h2>
+<h3>Data Science, AI &amp; Machine Learning Intern</h3>
+<p class="meta">Edxera · Current</p>
+<ul class="experience-list">
+<li>Develop Python projects that apply machine learning to practical problems.</li>
+<li>Preprocess data, explore patterns, and communicate findings through visualizations.</li>
+<li>Build, train, and evaluate machine learning models.</li>
+</ul>
+</div>
+<div id="education">
+<h2>Education &amp; certification</h2>
+<dl class="education">
+<dt>NSDC Certified Program in Data Science &amp; AI</dt><dd>2025–2026</dd>
+<dt>Bachelor of Commerce in Computer Applications</dt><dd>Mahatma Gandhi University · 2022–2025</dd>
+</dl>
+</div>
 </section>
+<section class="wrap skill-section" id="skills">
+<h2>Technical skills</h2>
+<dl class="skills-grid">
+<div><dt>Programming &amp; data</dt><dd>Python, SQL, pandas, NumPy, exploratory data analysis, visualization</dd></div>
+<div><dt>Machine learning</dt><dd>scikit-learn, classification, regression, Random Forest, model training and evaluation</dd></div>
+<div><dt>Natural language processing</dt><dd>TF-IDF, cosine similarity, sentence embeddings, PDF text extraction</dd></div>
+<div><dt>Computer vision</dt><dd>Ultralytics YOLO, OpenCV, CNNs, object detection, video processing</dd></div>
+<div><dt>Application development</dt><dd>Streamlit, FastAPI, Plotly</dd></div>
+</dl>
+</section>
+<section class="wrap contact" id="contact"><h2>Get in touch</h2><p>For AI/ML, data science, or Python development opportunities, reach me by email.</p><a class="email" href="mailto:sadhikasunilkumar@gmail.com">sadhikasunilkumar@gmail.com</a></section>
 </main>
 <footer class="wrap"><span>Sadhika V. S.</span><a href="https://github.com/sadhikasunilkumar-lgtm">GitHub</a></footer>
 </body>
