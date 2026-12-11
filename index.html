@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sadhika V. S., Applied AI/ML Developer. Explore Python projects in computer vision and natural language processing.">
+<meta name="description" content="Sadhika V. S., AI/ML Developer | Product Engineer. Python projects in computer vision and NLP, with experience building and supporting web and mobile products.">
 <meta name="theme-color" content="#0d1420">
-<title>Sadhika V. S. | Applied AI/ML Developer</title>
-<link rel="stylesheet" href="style.css">
+<title>Sadhika V. S. | AI/ML Developer | Product Engineer</title>
+<link rel="stylesheet" href="style.css?v=product-engineering">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -18,21 +18,25 @@
 <section class="wrap hero" aria-labelledby="name">
 <div class="hero-content">
 <h1 id="name">Sadhika V. S.</h1>
-<p class="role">Applied AI/ML Developer</p>
-<p class="pitch">I build Python applications that track vehicles in video and compare resumes with job descriptions. My work spans data preparation, model training, and dashboards for reviewing results.</p>
+<p class="role">AI/ML Developer | Product Engineer</p>
+<p class="pitch">I build Python applications for computer vision and natural language processing. At Edxera &amp; Cosysta, I develop websites and help keep web and mobile products working for clients.</p>
 <div class="links"><a class="button primary" href="#work">Explore my projects</a><a class="button" href="mailto:sadhikasunilkumar@gmail.com">Email me</a><a class="button" href="https://github.com/sadhikasunilkumar-lgtm">GitHub profile</a></div>
 </div>
+<aside class="focus-panel" aria-label="Areas of work">
+  <div><h2>AI/ML development</h2><p>Object detection, semantic matching, model training and evaluation.</p></div>
+  <div><h2>Product engineering</h2><p>Website development, application debugging, regression testing, and client support.</p></div>
+</aside>
 </section>
 <section class="wrap work" id="work" aria-labelledby="work-title">
 <h2 id="work-title">Selected projects</h2>
 <div class="grid">
 <article class="card">
 <img class="cover" src="assets/vehicle-detection.webp" alt="Illustration of vehicle detection boxes over traffic at an intersection" width="1200" height="675" decoding="async">
-<div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Built a dashboard that detects vehicles in images, tracks them across video frames, and exports annotated footage with counts by vehicle type.</p><details><summary>Implementation details</summary><p>The Streamlit dashboard uses YOLO11n and ByteTrack. I prepared VisDrone annotations and trained a separate YOLO detector for cars, motorcycles, buses, lorries, and auto-rickshaws. An optional classifier estimates vehicle brands from cropped detections.</p></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
+<div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Built a dashboard that detects vehicles in images, tracks them across video frames, and exports annotated footage with counts by vehicle type.</p><details><summary>Implementation details</summary><ul class="detail-list"><li>Prepared VisDrone annotations and trained a custom YOLO detector for five vehicle types.</li><li>Integrated YOLO11n, OpenCV, and ByteTrack to track vehicle IDs across frames.</li><li>Built a Streamlit dashboard for counts by vehicle type and annotated video export.</li></ul></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
 </article>
 <article class="card">
 <img class="cover" src="assets/resume-matching.webp?v=laptop" alt="Illustrative laptop dashboard comparing a resume and a job description and highlighting skill matches" width="1200" height="675" decoding="async">
-<div class="body"><p class="eyebrow">Natural language processing</p><h3>Resume AI Matcher</h3><p>Built a Streamlit app that compares a PDF resume with a job description and shows matched skills, skill gaps, and experience indicators.</p><details><summary>Implementation details</summary><p>The app extracts PDF text, measures keyword overlap with TF-IDF, and compares meaning using MiniLM embeddings. A Plotly dashboard explains the component scores, and users can download a text report. An early FastAPI prototype provides health endpoints.</p></details><ul class="tags" aria-label="Technologies"><li>Python</li><li>Sentence Transformers</li><li>scikit-learn</li><li>Plotly</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/resume-ai-matcher">View resume project on GitHub</a></div>
+<div class="body"><p class="eyebrow">Natural language processing</p><h3>Resume AI Matcher</h3><p>Built a Streamlit app that compares a PDF resume with a job description and shows matched skills, skill gaps, and experience indicators.</p><details><summary>Implementation details</summary><ul class="detail-list"><li>Extracts text from PDF resumes and preprocesses both documents for comparison.</li><li>Uses TF-IDF, cosine similarity, and MiniLM sentence embeddings to compare wording and meaning.</li><li>Shows skills and experience indicators in a Plotly dashboard with a downloadable report.</li></ul></details><ul class="tags" aria-label="Technologies"><li>Python</li><li>Sentence Transformers</li><li>scikit-learn</li><li>Plotly</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/resume-ai-matcher">View resume project on GitHub</a></div>
 </article>
 </div>
 </section>
@@ -40,13 +44,14 @@
 <h2 id="experience-title">Experience</h2>
 <div class="experience-panel">
 <div>
-<h3>Data Science, AI &amp; Machine Learning Intern</h3>
-<p class="meta">Edxera · Current</p>
+<h3>Product Support Engineer</h3>
+<p class="meta">Edxera &amp; Cosysta</p>
 </div>
 <ul class="experience-list">
-<li>Develop Python projects that apply machine learning to practical problems.</li>
-<li>Preprocess data, explore patterns, and communicate findings through visualizations.</li>
-<li>Build, train, and evaluate machine learning models.</li>
+<li><strong>Website development.</strong> Design, build, and maintain websites and software. Work with the product team to develop and test features.</li>
+<li><strong>Application maintenance.</strong> Reproduce web and mobile bugs, diagnose root causes, implement fixes, and run regression checks.</li>
+<li><strong>Client support.</strong> Assess reported issues, communicate workarounds and progress, and follow up to confirm resolution.</li>
+<li><strong>Documentation.</strong> Record code changes, test results, and issue resolutions. Review recurring reports and recommend improvements.</li>
 </ul>
 </div>
 </section>
@@ -56,12 +61,13 @@
 <div><dt>Programming &amp; data</dt><dd>Python, SQL, pandas, NumPy, exploratory data analysis, visualization</dd></div>
 <div><dt>Machine learning</dt><dd>scikit-learn, classification, regression, Random Forest, model training and evaluation</dd></div>
 <div><dt>Natural language processing</dt><dd>TF-IDF, cosine similarity, sentence embeddings, PDF text extraction</dd></div>
-<div><dt>Computer vision</dt><dd>Ultralytics YOLO, OpenCV, CNNs, object detection, video processing</dd></div>
-<div><dt>Application development</dt><dd>Streamlit, FastAPI, Plotly</dd></div>
+<div><dt>Computer vision</dt><dd>Ultralytics YOLO, OpenCV, ByteTrack, object detection, video processing</dd></div>
+<div><dt>Application development</dt><dd>Web development, Streamlit, FastAPI, Plotly, Git</dd></div>
+<div><dt>Product support</dt><dd>Debugging, regression testing, technical documentation, client support</dd></div>
 </dl>
 </section>
 <section class="wrap contact" id="contact" aria-labelledby="contact-title">
-<div><h2 id="contact-title">Get in touch</h2><p>For AI/ML, data science, or Python development opportunities.</p></div>
+<div><h2 id="contact-title">Get in touch</h2><p>For AI/ML development and product engineering opportunities.</p></div>
 <a class="button primary" href="mailto:sadhikasunilkumar@gmail.com">Email Sadhika</a>
 </section>
 </main>
