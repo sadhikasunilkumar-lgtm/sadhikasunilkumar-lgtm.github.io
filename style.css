@@ -157,3 +157,12 @@ footer { margin-top: 2rem; border-top: 1px solid var(--line); color: var(--muted
 @media (prefers-reduced-motion: reduce) {
   .project-carousel { scroll-behavior: auto; }
 }
+
+@media (min-width: 961px) {
+  .project-carousel { overflow-x: hidden; scroll-snap-type: none; scrollbar-width: none; }
+  .project-carousel > article { flex-shrink: 0; }
+  .project-carousel.is-moving > article { transition: none; }
+  .project-carousel [data-carousel-copy] { pointer-events: none; }
+}
+.carousel-controls [data-autoplay] { min-width: 3.8rem; }
+.carousel-controls [data-autoplay][hidden] { display: none; }

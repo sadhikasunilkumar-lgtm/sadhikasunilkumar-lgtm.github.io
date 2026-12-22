@@ -6,7 +6,7 @@
 <meta name="description" content="SADHIKA V.S, AI/ML Developer | Product Support Engineer. Professional ERP, web and Flutter projects, with Python applications in computer vision and natural language processing.">
 <meta name="theme-color" content="#0d1420">
 <title>SADHIKA V.S | AI/ML Developer | Product Support Engineer</title>
-<link rel="stylesheet" href="style.css?v=compact-dark">
+<link rel="stylesheet" href="style.css?v=auto-projects">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -61,6 +61,7 @@
   <h2 id="work-title">Professional projects</h2>
   <div class="carousel-controls" data-carousel-controls="professional-projects" aria-label="Professional project navigation">
     <button type="button" data-direction="-1" aria-label="Previous professional projects">Previous</button>
+    <button type="button" data-autoplay aria-pressed="false" aria-label="Pause automatic professional project movement">Pause</button>
     <button type="button" data-direction="1" aria-label="Next professional projects">Next</button>
   </div>
 </div>
@@ -99,8 +100,8 @@
     <div class="professional-body">
     <div class="professional-heading"><p class="eyebrow">Website development</p><h3>Fordel Website</h3></div>
     <dl class="metrics" aria-label="Project results"><div><dt>Branch location pages</dt><dd>2</dd></div><div><dt>Passing website tests</dt><dd>11</dd></div></dl>
-    <p>Contributed to creating a responsive office furniture website and its customer-facing features.</p>
-    <ul class="detail-list"><li>Worked on product galleries, video testimonials, Calicut and Trivandrum pages, navigation, and enquiry workflows.</li><li>Supported CMS content, SEO, and responsive styling, with desktop and mobile deployment checks.</li></ul>
+    <p>Contributed to a responsive Next.js office furniture website with a product catalogue, branded homepage, and Calicut and Trivandrum branch pages.</p>
+    <ul class="detail-list"><li>Implemented and refined product galleries, video testimonials, branch navigation, and enquiry and quotation workflows.</li><li>Supported CMS content, SEO, and responsive styling, with desktop and mobile deployment checks.</li></ul>
     <ul class="tags" aria-label="Technologies"><li>Next.js</li><li>React</li><li>TypeScript</li><li>CSS</li></ul>
     <a class="repo" href="https://fordel.in/">Visit Fordel website</a>
     </div>
@@ -110,17 +111,18 @@
   <h2 id="personal-title">Personal AI/ML projects</h2>
   <div class="carousel-controls" data-carousel-controls="personal-projects" aria-label="Personal project navigation">
     <button type="button" data-direction="-1" aria-label="Previous AI/ML projects">Previous</button>
+    <button type="button" data-autoplay aria-pressed="false" aria-label="Pause automatic AI/ML project movement">Pause</button>
     <button type="button" data-direction="1" aria-label="Next AI/ML projects">Next</button>
   </div>
 </div>
 <div class="grid project-carousel" id="personal-projects" role="region" aria-label="Personal AI/ML projects, scroll horizontally" tabindex="0">
 <article class="card">
 <img class="cover" src="assets/vehicle-detection.webp" alt="Illustration of vehicle detection boxes over traffic at an intersection" width="1200" height="675" decoding="async">
-<div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Built a dashboard that detects vehicles in images, tracks them across video frames, and exports annotated footage with counts by vehicle type.</p><dl class="metrics" aria-label="Project results"><div><dt>Dataset images</dt><dd>6,833</dd></div><div><dt>Vehicle classes</dt><dd>5</dd></div></dl><details><summary>Implementation details</summary><ul class="detail-list"><li>Prepared 6,290 training images and 543 validation images from VisDrone and trained a custom YOLO model for five vehicle classes.</li><li>Integrated YOLO11n, OpenCV, and ByteTrack to track vehicle IDs across frames.</li><li>Built a Streamlit dashboard for counts by vehicle type and annotated video export.</li></ul></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
+<div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Built a dashboard that detects vehicles in images, tracks them across video frames, and exports annotated footage with counts by vehicle type.</p><dl class="metrics" aria-label="Project results"><div><dt>Dataset images</dt><dd>6,833</dd></div><div><dt>Vehicle classes</dt><dd>5</dd></div></dl><details><summary>Implementation details</summary><ul class="detail-list"><li>Prepared 6,290 training images and 543 validation images from VisDrone and trained a custom YOLO model for five vehicle classes.</li><li>Integrated YOLO11n, OpenCV, and ByteTrack for image and video detection, unique vehicle ID tracking, and optional brand classification.</li><li>Built a Streamlit dashboard for counts by vehicle type and annotated video export, with dataset preparation, training and evaluation scripts.</li></ul></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
 </article>
 <article class="card">
 <img class="cover" src="assets/resume-matching.webp?v=laptop" alt="Illustrative laptop dashboard comparing a resume and a job description and highlighting skill matches" width="1200" height="675" decoding="async">
-<div class="body"><p class="eyebrow">Natural language processing</p><h3>Resume AI Matcher</h3><p>Built a Streamlit app that compares a PDF resume with a job description and shows matched skills, skill gaps, and experience indicators.</p><dl class="metrics" aria-label="Project results"><div><dt>Text matching methods</dt><dd>2</dd></div><div><dt>Weighted matching criteria</dt><dd>6</dd></div></dl><details><summary>Implementation details</summary><ul class="detail-list"><li>Extracts text from PDF resumes and preprocesses both documents for comparison.</li><li>Uses TF-IDF, cosine similarity, and MiniLM sentence embeddings to compare wording and meaning.</li><li>Shows text and semantic similarity, technical skills, skills, experience, and education in a Plotly dashboard with a downloadable report.</li></ul></details><ul class="tags" aria-label="Technologies"><li>Python</li><li>Sentence Transformers</li><li>scikit-learn</li><li>Plotly</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/resume-ai-matcher">View resume project on GitHub</a></div>
+<div class="body"><p class="eyebrow">Natural language processing</p><h3>Resume AI Matcher</h3><p>Built a Streamlit app that compares a PDF resume with a job description and shows matched skills, skill gaps, and experience indicators.</p><dl class="metrics" aria-label="Project results"><div><dt>Text matching methods</dt><dd>2</dd></div><div><dt>Weighted matching criteria</dt><dd>6</dd></div></dl><details><summary>Implementation details</summary><ul class="detail-list"><li>Extracts text from PDF resumes and preprocesses both documents for comparison.</li><li>Uses TF-IDF, cosine similarity, and MiniLM sentence embeddings to compare wording and meaning.</li><li>Shows text and semantic similarity, technical skills, skills, experience, and education in a Plotly dashboard with downloadable reports and an early FastAPI backend.</li></ul></details><ul class="tags" aria-label="Technologies"><li>Python</li><li>Sentence Transformers</li><li>scikit-learn</li><li>Plotly</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/resume-ai-matcher">View resume project on GitHub</a></div>
 </article>
 </div>
 </section>
@@ -130,6 +132,6 @@
 </section>
 </main>
 <footer class="wrap"><span>SADHIKA V.S</span><a href="https://github.com/sadhikasunilkumar-lgtm">GitHub</a></footer>
-<script src="carousel.js?v=compact-dark" defer></script>
+<script src="carousel.js?v=auto-projects" defer></script>
 </body>
 </html>
