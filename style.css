@@ -44,7 +44,7 @@ h1 { font-size: clamp(2.9rem, 7.4vw, 6.25rem); margin-bottom: .45rem; }
 .focus-panel div + div { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .focus-panel h2 { font-size: 1.15rem; margin-bottom: .35rem; color: var(--accent); letter-spacing: -.02em; }
 .focus-panel p { color: var(--muted); }
-.role { color: var(--accent); font-size: clamp(1.35rem, 4.3vw, 2.35rem); font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+.role { color: var(--accent); font-size: clamp(1.3rem, 3.3vw, 2.05rem); font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
 .pitch { max-width: 32em; color: var(--muted); font-size: clamp(1.05rem, 2.1vw, 1.28rem); }
 .links { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.65rem; }
 .button { display: inline-block; border: 1px solid var(--line); border-radius: .65rem; padding: .65rem 1rem; font-weight: 650; text-decoration: none; }
@@ -71,7 +71,7 @@ summary { cursor: pointer; font-weight: 650; }
 .experience-list { padding-left: 1.2rem; margin: 0; }
 .experience-list li + li { margin-top: .65rem; }
 .experience-list strong { color: var(--ink); }
-.skills-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem; margin: 0; }
+.skills-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; margin: 0; }
 .skills-grid div { padding: 1rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--panel); }
 .skills-grid dt { font-weight: 700; }
 .skills-grid dd { margin: .3rem 0 0; }
