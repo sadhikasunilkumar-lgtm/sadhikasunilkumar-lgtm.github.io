@@ -6,7 +6,7 @@
 <meta name="description" content="SADHIKA V.S, AI/ML Developer | Product Support Engineer. Professional ERP, web and Flutter projects, with Python applications in computer vision and natural language processing.">
 <meta name="theme-color" content="#102239">
 <title>SADHIKA V.S | AI/ML Developer | Product Support Engineer</title>
-<link rel="stylesheet" href="style.css?v=recruiter-portfolio">
+<link rel="stylesheet" href="style.css?v=project-carousel">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -57,8 +57,14 @@
 </div>
 </section>
 <section class="wrap work" id="work" aria-labelledby="work-title">
-<h2 id="work-title">Professional projects</h2>
-<div class="professional-grid">
+<div class="section-heading">
+  <h2 id="work-title">Professional projects</h2>
+  <div class="carousel-controls" data-carousel-controls="professional-projects" aria-label="Professional project navigation">
+    <button type="button" data-direction="-1" aria-label="Previous professional projects">Previous</button>
+    <button type="button" data-direction="1" aria-label="Next professional projects">Next</button>
+  </div>
+</div>
+<div class="professional-grid project-carousel" id="professional-projects" role="region" aria-label="Professional projects, scroll horizontally" tabindex="0">
   <article class="professional-card">
     <figure class="professional-cover dashboard-cover">
       <img src="assets/edxera-lms.webp" alt="Edxera LMS demo dashboard with college management, administration, accounts and teaching tools" width="1440" height="820" loading="lazy" decoding="async">
@@ -100,8 +106,14 @@
     </div>
   </article>
 </div>
-<h2 class="personal-title" id="personal-title">Personal AI/ML projects</h2>
-<div class="grid" aria-labelledby="personal-title">
+<div class="section-heading personal-title">
+  <h2 id="personal-title">Personal AI/ML projects</h2>
+  <div class="carousel-controls" data-carousel-controls="personal-projects" aria-label="Personal project navigation">
+    <button type="button" data-direction="-1" aria-label="Previous AI/ML projects">Previous</button>
+    <button type="button" data-direction="1" aria-label="Next AI/ML projects">Next</button>
+  </div>
+</div>
+<div class="grid project-carousel" id="personal-projects" role="region" aria-label="Personal AI/ML projects, scroll horizontally" tabindex="0">
 <article class="card">
 <img class="cover" src="assets/vehicle-detection.webp" alt="Illustration of vehicle detection boxes over traffic at an intersection" width="1200" height="675" decoding="async">
 <div class="body"><p class="eyebrow">Computer vision</p><h3>Custom Vehicle Detection &amp; Counting System</h3><p>Built a dashboard that detects vehicles in images, tracks them across video frames, and exports annotated footage with counts by vehicle type.</p><dl class="metrics" aria-label="Project results"><div><dt>Dataset images</dt><dd>6,833</dd></div><div><dt>Vehicle classes</dt><dd>5</dd></div></dl><details><summary>Implementation details</summary><ul class="detail-list"><li>Prepared 6,290 training images and 543 validation images from VisDrone and trained a custom YOLO model for five vehicle classes.</li><li>Integrated YOLO11n, OpenCV, and ByteTrack to track vehicle IDs across frames.</li><li>Built a Streamlit dashboard for counts by vehicle type and annotated video export.</li></ul></details><ul class="tags" aria-label="Technologies"><li>YOLO11</li><li>OpenCV</li><li>ByteTrack</li><li>Streamlit</li></ul><a class="repo" href="https://github.com/sadhikasunilkumar-lgtm/custom-vehicle-detection-counting">View vehicle project on GitHub</a></div>
@@ -118,5 +130,6 @@
 </section>
 </main>
 <footer class="wrap"><span>SADHIKA V.S</span><a href="https://github.com/sadhikasunilkumar-lgtm">GitHub</a></footer>
+<script src="carousel.js" defer></script>
 </body>
 </html>
