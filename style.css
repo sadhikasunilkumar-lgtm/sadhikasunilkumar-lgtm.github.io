@@ -139,23 +139,21 @@ footer { margin-top: 2rem; border-top: 1px solid var(--line); color: var(--muted
 .section-heading h2 { margin: 0; }
 .professional-card, .card {
   transform-origin: center center;
-  animation: gentle-card-wobble 6s ease-in-out infinite;
+  animation: gentle-card-wobble 11s ease-in-out infinite;
   animation-delay: var(--motion-delay, 0s);
 }
-.professional-card:nth-child(2), .card:nth-child(2) { --motion-delay: .8s; }
-.professional-card:nth-child(3) { --motion-delay: 1.6s; }
+.professional-card:nth-child(2), .card:nth-child(2) { --motion-delay: 1.6s; }
+.professional-card:nth-child(3) { --motion-delay: 3.2s; }
 .professional-card:hover, .card:hover,
 .professional-card:focus-within, .card:focus-within {
   animation: none;
   transform: none;
 }
 @keyframes gentle-card-wobble {
-  0%, 70%, 100% { transform: rotate(0); }
-  75% { transform: rotate(-.55deg); }
-  80% { transform: rotate(.55deg); }
-  85% { transform: rotate(-.32deg); }
-  90% { transform: rotate(.32deg); }
-  95% { transform: rotate(0); }
+  0%, 76%, 100% { transform: rotate(0); }
+  82% { transform: rotate(-.16deg); }
+  88% { transform: rotate(.16deg); }
+  94% { transform: rotate(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .professional-card, .card { animation: none; }
