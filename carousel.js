@@ -5,6 +5,7 @@ for (const controls of document.querySelectorAll("[data-carousel-controls]")) {
 
   const updateControls = () => {
     const end = carousel.scrollWidth - carousel.clientWidth;
+    controls.hidden = end <= 2;
     previous.disabled = carousel.scrollLeft <= 2;
     next.disabled = carousel.scrollLeft >= end - 2;
   };
