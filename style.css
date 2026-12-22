@@ -197,3 +197,12 @@ footer { margin-top: 2rem; border-top: 1px solid var(--line); color: var(--muted
   .resume-preview img { width: min(100%,11rem); }
   .resume-actions .button { flex: 1 1 auto; }
 }
+
+#personal-projects { grid-template-columns: repeat(3,minmax(0,1fr)); }
+#personal-projects .card:nth-child(3) { --motion-delay: 3.2s; }
+@media (max-width: 960px) {
+  #personal-projects { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 650px) {
+  #personal-projects { grid-template-columns: 1fr; }
+}
